@@ -1,0 +1,7 @@
+# AmigoSecreto
+
+## Descripción
+
+## Instalación
+
+## Uso
